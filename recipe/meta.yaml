@@ -3,7 +3,7 @@
 
 package:
   name: r-riskmetric
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: dfbfa315ea30a8c5cacd7fb0a8cf7649e1ea6d35294b35bf3cea99493f56adb7
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
